@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nexvox AI Solutions Limited</title>
+  <style>
+    :root {
+      --bg: #0d1117;
+      --fg: #e6edf3;
+      --accent: #58a6ff;
+      --card-bg: #161b22;
+      --card-hover: #1f242b;
+    }
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: var(--bg);
+      color: var(--fg);
+      line-height: 1.6;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    header {
+      position: relative;
+      width: 100%;
+      padding: 100px 20px 60px;
+      text-align: center;
+      background: linear-gradient(135deg, #0d1117 0%, #161b22 100%);
+    }
+    header h1 {
+      font-size: 3rem;
+      margin: 0;
+      color: var(--accent);
+    }
+    header p {
+      font-size: 1.25rem;
+      margin-top: 0.5rem;
+      color: #8b949e;
+    }
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: var(--bg);
+      padding: 10px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 100;
+      border-bottom: 1px solid #21262d;
+    }
+    nav .logo {
+      font-size: 1.2rem;
+      font-weight: bold;
+      color: var(--accent);
+    }
+    nav .menu a {
+      margin-left: 20px;
+      font-size: 0.95rem;
+      color: var(--fg);
+    }
+    section {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 60px 20px;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
+      gap: 30px;
+    }
+    .card {
+      background: var(--card-bg);
+      padding: 30px 20px;
+      border-radius: 8px;
+      transition: background 0.3s ease;
+    }
+    .card:hover {
+      background: var(--card-hover);
+    }
+    .card h3 {
+      margin-top: 0;
+      color: var(--accent);
+    }
+    .card p {
+      margin-bottom: 0;
+      color: #c9d1d9;
+    }
+    .insights-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .insights-list li {
+      margin-bottom: 20px;
+    }
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      background: var(--bg);
+      color: #8b949e;
+      font-size: 0.9rem;
+    }
+    @media (max-width: 600px) {
+      header {
+        padding: 80px 20px 40px;
+      }
+      header h1 {
+        font-size: 2.25rem;
+      }
+      nav .menu a {
+        margin-left: 10px;
+        font-size: 0.9rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">Nexvox AI</div>
+    <div class="menu">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#insights">Insights</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <header>
+    <h1>Nexvox AI Solutions Limited</h1>
+    <p>Innovating Africa’s Future Through Artificial Intelligence</p>
+  </header>
+
+  <section id="about">
+    <h2>Who We Are</h2>
+    <p>Based in Uganda, Nexvox AI Solutions Limited develops innovative and scalable AI technologies tailored to Africa’s industries and communities. We help both governments and private companies harness the power of data, drive inclusion, and ensure ethical AI practices.</p>
+  </section>
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Custom AI Solutions</h3>
+        <p>Developing AI models, data-processing systems and analytics frameworks to address Africa’s unique industry challenges.</p>
+      </div>
+      <div class="card">
+        <h3>Data & Insight Platforms</h3>
+        <p>Building systems that enhance data collection, analysis and actionable insights for governments and private enterprises.</p>
+      </div>
+      <div class="card">
+        <h3>Inclusion & Ethics</h3>
+        <p>Designing affordable AI technologies while promoting data privacy, security and ethical AI practices across communities.</p>
+      </div>
+      <div class="card">
+        <h3>Consultancy & Training</h3>
+        <p>Offering ICT & AI consultancy, digital transformation support and professional training to empower organisations.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="insights">
+    <h2>Latest Insights</h2>
+    <ul class="insights-list">
+      <li><a href="#">[Date] Coming soon – our first insight piece</a></li>
+      <li><a href="#">[Date] Coming soon – stay tuned for updates</a></li>
+      <li><a href="#">[Date] Coming soon – check back soon</a></li>
+    </ul>
+    <p><em>More to be published here soon — sign up for updates.</em></p>
+  </section>
+
+  <section id="contact">
+    <h2>Get in Touch</h2>
+    <p>Have a project in mind? Reach out to us at <a href="mailto:info@nexvoxai.com">info@nexvoxai.com</a> and let’s explore how we can help.</p>
+  </section>
+
+  <footer>
+    &copy; 2025 Nexvox AI Solutions Limited. All Rights Reserved.
+  </footer>
+
+</body>
+</html>
